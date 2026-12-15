@@ -1,0 +1,5 @@
+{
+  "project": "DL-LAB1",
+  "model_status": "No predictive model is trained in the supplied notebook.",
+  "note": "The source notebook performs Titanic dataset exploration and preprocessing only."
+}

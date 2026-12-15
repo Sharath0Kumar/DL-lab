@@ -1,0 +1,16 @@
+# Configuration for Lab 1: Titanic data preprocessing
+dataset:
+  name: Titanic
+  url: "https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv"
+
+columns:
+  numerical: ["Age", "Fare"]
+  categorical: ["Sex", "Embarked"]
+  target: "Survived"
+
+preprocessing:
+  fill_age_with: "mean"       # Options: mean, median
+  fill_embarked_with: "mode"
+  one_hot_encode: ["Sex", "Embarked"]
+  label_encode: ["Survived"]
+  scale: ["Age", "Fare"]
