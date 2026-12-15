@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DL-LAB1
 
 This project organizes the code from the supplied `AIMLlab3(1).ipynb` Colab
@@ -78,3 +79,6 @@ neural-network activation functions, a model architecture, or model training.
 Therefore, `activations.py` and `model.py` are included as empty documented
 placeholders to match the requested directory structure. `train.py` runs the
 existing preprocessing workflow; it does not pretend to train a model.
+=======
+# DL-lab
+>>>>>>> e524cea8bc00392d775271119fe51d2cf0b10bc0
